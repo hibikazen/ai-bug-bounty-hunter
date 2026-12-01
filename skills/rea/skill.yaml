@@ -1,0 +1,5 @@
+name: "rea"
+title: "Rea"
+description: "Reverse-engineer closed-source targets for bug bounty hunting with the REA CLI (EVM bytecode, native binaries, JS/Electron apps). Use when a claim depends on a shipped binary or deployed bytecode, not on available source."
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "antislop-ui"
+title: "Antislop UI"
+description: "UI and visual skill for antislop. Use when building or editing any interface: color, layout, components, motion, and page performance. Load with the core."
+category: "Work and knowledge"
+include_in_prompt: false

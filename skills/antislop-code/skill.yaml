@@ -1,0 +1,5 @@
+name: "antislop-code"
+title: "Antislop Code"
+description: "Code comment hygiene for AI coding agents: remove generic AI-slop comments, keep the valuable ones, never touch the code. Load with the core."
+category: "Work and knowledge"
+include_in_prompt: false

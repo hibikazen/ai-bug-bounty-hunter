@@ -74,8 +74,24 @@ templates/
   report-template.md
   recon-notes-template.md
   triage-checklist.md
+skills/           The live skill set from our hunts (Nov–Dec 2026): the
+  agentic-bug-hunter workflow, eligibility + filing checks, REA,
+  evm-decompile, Cloudflare security-audit, and more. See skills/README.md.
 CREDITS.md            Every project and methodology this kit builds on.
 ```
+
+## Skills (updated 1 Dec 2026)
+
+The `skills/` folder holds the exact skill files used on our hunts —
+19 skills, copied as-is from the hunting VM. A skill is a playbook your
+agent loads when the task calls for it: the hunt workflow, the
+eligibility and filing-verification checks, the REA and evm-decompile
+reverse-engineering lanes, the Cloudflare security-audit workflow, and
+supporting skills (make.fun entries, anti-slop building, HTML email
+format). Copy the folders you need into your agent's skills directory;
+see [skills/README.md](skills/README.md) for the list and the install
+notes. Paths inside the skills point at our VM layout — adapt them to
+your machine; the workflow and the rules are what matter.
 
 ## The rules that matter most
 

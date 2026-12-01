@@ -1,0 +1,5 @@
+name: "evm-decompile"
+title: "Evm Decompile"
+description: "Rebuild byte-identical, fuzz-proven Solidity for an unverified EVM contract (address + RPC) so it can be audited with Slither/Foundry. Use when a hunt target's contract has no published source — read the upstream skill in the repo clone first, work per-target under the hunt workspace, and never submit to Sourcify or any explorer without Andra's explicit go."
+category: "Work and knowledge"
+include_in_prompt: false

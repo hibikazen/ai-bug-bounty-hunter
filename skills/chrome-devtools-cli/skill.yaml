@@ -1,0 +1,5 @@
+name: "chrome-devtools-cli"
+title: "Chrome Devtools Cli"
+description: "Use this skill to write shell scripts or run shell commands to automate tasks in the browser or otherwise use Chrome DevTools via CLI."
+category: "Work and knowledge"
+include_in_prompt: false

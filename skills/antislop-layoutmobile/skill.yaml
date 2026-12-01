@@ -1,0 +1,5 @@
+name: "antislop-layoutmobile"
+title: "Antislop Layoutmobile"
+description: "Mobile layout skill for antislop. Use for layouts that reflow across screen sizes, phone to desktop: grids, overflow, tap targets. Load with the core."
+category: "Work and knowledge"
+include_in_prompt: false

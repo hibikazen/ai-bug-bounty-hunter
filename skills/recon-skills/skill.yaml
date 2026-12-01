@@ -1,0 +1,5 @@
+name: "recon-skills"
+title: "Recon Skills"
+description: "Web2 recon and pentest skill pack (uphiago/recon-skills): 41 original recon skills, recon/pentest playbooks, cross-wave delta analysis, attack chains, plus original hunt skills (MCP security, Firebase, Supabase, mass assignment, prototype pollution). Use when starting recon on a web2 target or a web/app lane, or before a specific recon technique."
+category: "Work and knowledge"
+include_in_prompt: false

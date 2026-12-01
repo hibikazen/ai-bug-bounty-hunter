@@ -1,0 +1,5 @@
+name: "antislop-pixel"
+title: "Antislop Pixel"
+description: "Reproduce a web UI 1:1 (Reference Website) or extract a measured Design System spec (design.md) from Screenshots (single or multi-state), Live Links, or Screen Recordings. Runs Step 0 preflight readiness checks first, adapts keyframes to cover long scrolls cleanly, keeps debug artifacts in .antislop-pixel/, and enforces calibrated pixel, structural, and zoom gates."
+category: "Work and knowledge"
+include_in_prompt: false

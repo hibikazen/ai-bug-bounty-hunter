@@ -1,0 +1,5 @@
+name: "cbh-hunt-patterns"
+title: "Cbh Hunt Patterns"
+description: "Pattern-backed web2 bug hunting from the Claude-BugHunter bundle (681 disclosed-report patterns, 433 cited, across 36 classes + 58 per-class hunt skills). Use when hunting a web2 target or a web/app lane, before diving into a specific vulnerability class."
+category: "Work and knowledge"
+include_in_prompt: false

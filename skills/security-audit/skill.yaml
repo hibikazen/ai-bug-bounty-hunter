@@ -1,0 +1,5 @@
+name: "security-audit"
+title: "Security Audit"
+description: "Multi-phase security audit workflow (Cloudflare's security-audit skill): reconnaissance with a coverage ledger, coverage-led hunting waves with critic passes, adversarial candidate validation, schema-validated findings. Use for full codebase audits; guidance mode for focused security questions."
+category: "Work and knowledge"
+include_in_prompt: false

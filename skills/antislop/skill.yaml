@@ -1,0 +1,5 @@
+name: "antislop"
+title: "Antislop"
+description: "Anti Slop: Rules for AI Coding Agents. The core filter. Load always to stop generic AI slop."
+category: "Work and knowledge"
+include_in_prompt: false

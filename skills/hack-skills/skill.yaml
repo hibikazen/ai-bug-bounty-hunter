@@ -1,0 +1,5 @@
+name: "hack-skills"
+title: "Hack Skills"
+description: "Selective router into yaklang/hack-skills (102 agent skills, MIT): 2 EVM/DeFi playbooks + 6 web playbooks (IDOR/BOLA, auth bypass, race condition, business logic, subdomain takeover). Use when hunting a web2 target or a web/app lane, or when an EVM/DeFi audit needs the classic checklist — read the selected skill from the repo clone first."
+category: "Work and knowledge"
+include_in_prompt: false

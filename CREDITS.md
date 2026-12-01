@@ -14,6 +14,15 @@ star and support the projects below.
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [elementalsouls](https://github.com/elementalsouls) (Sachin Sharma) | MIT (code), CC BY 4.0 (content) | The disclosed-report pattern library concept (learn from paid findings before hunting a class) and the 2026 Web3 audit deltas (flash-loan / reentrancy / secondary-oracle classes still paying; EIP-1153, EIP-7702, ERC-4337, ZK-bridge, and LST-depeg notes; Immunefi PoC discipline). Adapted into `docs/03-the-hunt-workflow.md` and `docs/06-tools.md`. |
 | [recon-skills](https://github.com/uphiago/recon-skills) | [uphiago](https://github.com/uphiago) (Hiago Felipe) | MIT | Recon workflow structure (meta playbooks, discovery and enumeration skills) and the evidence standard (a response code alone never proves a vulnerability). Adapted into `docs/03-the-hunt-workflow.md` and `agent/prompts/01-first-recon.md`. |
 | [REA — Reverse Engineer Anything](https://github.com/morluto/rea) | [morluto](https://github.com/morluto) | MIT | The reverse-engineering lane: EVM bytecode interface inference, native binary static inspection, and JS/Electron app analysis for closed-source targets. Referenced in `docs/06-tools.md`. |
+| [evm-decompile](https://github.com/aaronjmars/evm-decompile) | [aaronjmars](https://github.com/aaronjmars) | MIT | Rebuilds byte-identical Solidity for an unverified EVM contract (bytecode + signature DBs, compile grid, differential fuzz proof). Added to `skills/evm-decompile/` in Dec 2026. |
+| [hack-skills](https://github.com/yaklang/hack-skills) | [yaklang](https://github.com/yaklang) | MIT | Router over 8 skills (2 blockchain + 6 web), installed selectively in `skills/hack-skills/` in Nov 2026. |
+| [anti-slop](https://github.com/miqdadbadjuber/anti-slop) | [miqdadbadjuber](https://github.com/miqdadbadjuber) | MIT | The anti-slop filter (40 rules, delivery gate) for building UIs/apps. Added to `skills/antislop*/` in Nov 2026. |
+| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Google | Apache 2.0 | Chrome DevTools MCP server/CLI: run JavaScript in a page. Added to `skills/chrome-devtools-cli/` in Nov 2026. |
+
+The skills `bounty_program_eligibility`, `bounty_filing_verification`,
+`makefun_contest_entry`, `html_email_format`, and `humanizer` in
+`skills/` are our own workflow notes from the hunts, written Nov–Dec
+2026 — not adapted from an upstream project.
 
 ## Platforms and tooling references
 

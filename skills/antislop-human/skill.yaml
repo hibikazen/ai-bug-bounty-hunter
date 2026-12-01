@@ -1,0 +1,5 @@
+name: "antislop-human"
+title: "Antislop Human"
+description: "Human and accessibility skill for antislop. Contrast, keyboard, focus, states, and interaction affordances for real people. Includes the contrast checker. Load with the core."
+category: "Work and knowledge"
+include_in_prompt: false
